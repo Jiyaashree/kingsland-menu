@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff8ed;
+    color: #3b1712;
+}
+
+/* HEADER */
+
+header {
+    background-color: #641c19;
+    padding: 18px 7%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #e6c77b;
+    background-color: white;
+}
+
+.brand h1 {
+    font-family: 'Ma Shan Zheng', cursive;
+    font-size: 55px;
+    color: #ffe3a0;
+    letter-spacing: 2px;
+}
+
+.brand p {
+    color: white;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    text-align: center;
+    padding: 45px 15px;
+    background-color: #f2dfc1;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    color: #641c19;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #69413a;
+}
+
+/* FOOD MENU */
+
+.section-heading {
+    text-align: center;
+    font-size: 30px;
+    margin: 35px 0 25px;
+    color: #641c19;
+}
+
+.food-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.food-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #eadcc8;
+}
+
+.food-card h3 {
+    margin: 14px 8px 5px;
+    font-size: 19px;
+}
+
+.food-card p {
+    color: #805047;
+    font-size: 14px;
+    margin: 5px 10px;
+}
+
+.price {
+    color: #8b211b;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 12px;
+}
+
+.food-card button {
+    background-color: #741f1b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.food-card button:hover {
+    background-color: #a53a2e;
+}
+
+/* CART */
+
+.cart-section {
+    width: 85%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.cart-section h2 {
+    text-align: center;
+    color: #641c19;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eadcc8;
+}
+
+.cart-item button {
+    background-color: #a52a22;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-section h3 {
+    text-align: right;
+    margin-top: 20px;
+    color: #641c19;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #888;
+    padding: 15px;
+}
+
+.clear-btn {
+    display: block;
+    margin: 20px auto 0;
+    background-color: #641c19;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #641c19;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 600px) {
+    .brand h1 {
+        font-size: 40px;
+    }
+
+    .logo {
+        width: 85px;
+        height: 85px;
+    }
+
+    .brand {
+        gap: 12px;
+    }
+
+    .cart-section {
+        width: 92%;
+    }
+}
+
